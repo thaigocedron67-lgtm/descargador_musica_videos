@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+descargas/
+historial_descargas.txt
+.venv/
+venv/
